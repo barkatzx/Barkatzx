@@ -42,6 +42,8 @@ Beyond client work, I'm passionate about building products, exploring emerging t
 
 **My philosophy:** Good software is not just about making things work. It's about building systems that can evolve.
 
+---
+
 ## Current Focus
 
 <table>
@@ -71,17 +73,21 @@ Beyond client work, I'm passionate about building products, exploring emerging t
   </tr>
 </table>
 
+---
+
 ## Products & Ventures
 
 I believe in building products that solve real-world problems, not just writing code.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
+
+<img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/01-primary-green-tile.jpg" width="80" height="80" alt="Qodeax Logo" />
 
 ### 🏢 Qodeax
 
-**Software Engineering Agency**
+**Software Engineering Company**
 
 Building our own software products and delivering custom technology solutions for startups and growing businesses.
 
@@ -90,7 +96,9 @@ Building our own software products and delivering custom technology solutions fo
 [Visit Qodeax →](https://qodeax.com)
 
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
+
+<img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/app-icon-green-tile.jpg" width="80" height="80" alt="QDMS Logo" />
 
 ### 🏥 QDMS
 
@@ -105,7 +113,9 @@ A software platform designed to streamline diagnostic center operations, patient
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
+
+<img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/MediCarePLC.png" width="80" height="80" alt="MediCarePLC Logo" />
 
 ### 💊 MediCarePLC
 
@@ -118,7 +128,9 @@ A B2B pharmacy technology venture focused on helping pharmacy owners manage and 
 [Visit MediCarePLC →](https://medicareplc.com)
 
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
+
+<img src="https://img.shields.io/badge/AI-Innovation-7aa2f7?style=for-the-badge&logo=openai&logoColor=white" height="80" alt="AI Innovation" />
 
 ### 🧠 AI & Innovation
 
@@ -283,7 +295,7 @@ I'm always interested in meaningful conversations about software engineering, pr
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" width="32" height="32" alt="Medium" />
   </a>
   &nbsp;
-  <!-- Stack Overflow: replace USER_ID with your numeric ID from your profile URL -->
+  <!-- Replace USER_ID with your numeric Stack Overflow ID, or delete this block -->
   <a href="https://stackoverflow.com/users/USER_ID" target="_blank">
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" alt="Stack Overflow" />
   </a>
