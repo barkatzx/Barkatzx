@@ -1,13 +1,13 @@
 <!-- =========================================================
      BARKAT ULLAH | GITHUB PROFILE
-     Founder • CTO • Product Builder
+     Founder • Full Stack Engineer • Product Builder
 ========================================================= -->
 
 <div align="center">
 
   <h1>Barkat Ullah</h1>
 
-  <h3>Founder · CTO · Product Builder</h3>
+  <h3>Founder · Full Stack Engineer · AI Engineer</h3>
 
   <p>
     Building scalable software products, engineering intelligent systems,
@@ -34,7 +34,7 @@
 
 I'm the **Founder & Chief Technology Officer at [Qodeax](https://qodeax.com)**, where I build software products and help startups and growing businesses transform ideas into scalable digital solutions.
 
-My engineering foundation combines Computer Science fundamentals, problem-solving, and practical software development. I work across the full product lifecycle — from architecture and database design to backend systems, frontend applications, deployment, and optimization.
+My engineering foundation combines Computer Science fundamentals, problem-solving, and practical software development. I work across the full product lifecycle from architecture and database design to backend systems, frontend applications, deployment, and optimization.
 
 I specialize in building maintainable backend services, scalable SaaS platforms, modern web applications, and cross-platform mobile solutions. I value clean architecture, thoughtful engineering decisions, performance, and long-term maintainability.
 
@@ -81,7 +81,7 @@ I believe in building products that solve real-world problems, not just writing 
 
 ### 🏢 Qodeax
 
-**Software Engineering Company**
+**Software Engineering Agency**
 
 Building our own software products and delivering custom technology solutions for startups and growing businesses.
 
