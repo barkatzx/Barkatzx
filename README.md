@@ -31,11 +31,53 @@ Beyond client projects, I'm passionate about building products and exploring new
   <a href="https://medicareplc.com"><img src="https://img.shields.io/badge/MediCarePLC-Pharmacy%20Technology-2563EB?style=for-the-badge" /></a>
 </p>
 
+
 ### Skills
+
+**Languages & Frameworks**
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,c,cpp,js,react,nextjs,ts,redux,nodejs,express,nestjs,go,fastapi,firebase,mongodb,postgres,mysql,supabase,postman,docker,prisma,flutter,linux,wordpress,php,kubernetes,nginx" />
+    <img src="https://skillicons.dev/icons?i=py,c,cpp,js,ts,react,nextjs,redux,nodejs,express,nestjs,go,fastapi,flutter,php,wordpress" />
+  </a>
+</p>
+
+**Databases & Backend Services**
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase,redis,prisma" />
+  </a>
+</p>
+
+**AI & AI-Assisted Development**
+
+<p align="left">
+  <a href="https://openai.com" target="_blank">
+    <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  </a>
+  <a href="https://claude.ai" target="_blank">
+    <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  </a>
+  <a href="https://opencode.ai" target="_blank">
+    <img src="https://img.shields.io/badge/OpenCode-18181B?style=for-the-badge&logo=terminal&logoColor=white" />
+  </a>
+  <a href="https://github.com/features/copilot" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub%20Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white" />
+  </a>
+  <a href="https://cursor.com" target="_blank">
+    <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+  </a>
+  <a href="https://gemini.google.com" target="_blank">
+    <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  </a>
+</p>
+
+**DevOps & Developer Tools**
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,git,github,postman,vercel" />
   </a>
 </p>
 
