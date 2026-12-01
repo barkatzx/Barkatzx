@@ -71,8 +71,6 @@ Beyond client work, I'm passionate about building products, exploring emerging t
   </tr>
 </table>
 
----
-
 ## Products & Ventures
 
 I believe in building products that solve real-world problems, not just writing code.
@@ -83,7 +81,7 @@ I believe in building products that solve real-world problems, not just writing 
 
 ### 🏢 Qodeax
 
-**Software Engineering Agency**
+**Software Engineering Company**
 
 Building our own software products and delivering custom technology solutions for startups and growing businesses.
 
@@ -115,7 +113,7 @@ A software platform designed to streamline diagnostic center operations, patient
 
 A B2B pharmacy technology venture focused on helping pharmacy owners manage and grow their businesses through digital solutions.
 
-`B2B` `Pharmacy Tech` `Medicine`
+`B2B` `Pharmacy Tech` `Mobile`
 
 [Visit MediCarePLC →](https://medicareplc.com)
 
