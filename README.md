@@ -1,8 +1,3 @@
-<!-- =========================================================
-     BARKAT ULLAH | GITHUB PROFILE
-     Founder • Full Stack Engineer • Product Builder
-========================================================= -->
-
 <div align="center">
 
   <h1>Barkat Ullah</h1>
