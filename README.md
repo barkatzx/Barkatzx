@@ -1,233 +1,124 @@
 
-<!-- ======================================================= -->
-<!-- BARKAT ULLAH | GITHUB PROFILE README                    -->
-<!-- ======================================================= -->
+# Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Barkat Ullah
 
-<div align="center">
+### Founder · CTO · Product Builder
 
-  <h1>Hey, I'm Barkat Ullah 👋</h1>
-  <h3>Founder · Full Stack Engineer · Product Builder</h3>
+I'm the Founder & Chief Technology Officer at [Qodeax](https://qodeax.com), where I build software products and help startups and growing businesses turn their ideas into scalable digital solutions.
 
-  <p>
-    Building scalable software products, engineering intelligent systems,
-    and turning ideas into technology that matters.
-  </p>
+My technical foundation is rooted in Computer Science fundamentals, including Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), and problem-solving. I apply these fundamentals to software architecture, system design, API development, and database modeling.
 
-  <p>
-    <a href="https://barkatulla.com">
-      <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-18181B?style=for-the-badge&logo=vercel&logoColor=white" />
-    </a>
-    <a href="https://www.linkedin.com/in/barkatzx">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="mailto:barkatullah.zx@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-    </a>
-  </p>
+I specialize in backend engineering with Node.js, Express, NestJS, FastAPI, and Golang, building structured, scalable, and maintainable services. My database experience includes PostgreSQL, MySQL, and MongoDB, alongside Prisma, Supabase, Neon, and Firebase.
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:1e293b&height=2&section=header" width="100%" />
+On the application side, I build modern web and mobile applications using React, Next.js, and Flutter. I focus on clean architecture, performance, maintainability, and delivering reliable end-to-end software solutions.
 
-</div>
+Beyond client projects, I'm passionate about building products and exploring new technologies. Through Qodeax and my ventures, I'm working on SaaS platforms, diagnostic management software, pharmacy technology, and AI-powered applications. 🚀
 
-## 👨‍💻 About Me
+* 🌍 I'm based in Bangladesh
+* 🖥️ See my portfolio at [Portfolio](https://barkatulla.com/)
+* ✉️ Contact me at [barkatullah.zx@gmail.com](mailto:barkatullah.zx@gmail.com)
+* 🏢 Founder & Lead Full Stack Engineer at [Qodeax](https://qodeax.com)
+* 🏥 Building [QDMS](https://qdms.qodeax.com) – Diagnostic Management System
+* 💊 Co-Founder of [MediCarePLC](https://medicareplc.com) – Pharmacy Technology
+* 🧠 Currently exploring AI Engineering and RAG
+* 🤝 Open to collaborating on interesting projects
+* ⚡ Passionate about engineering, product development, and continuous learning
 
-I'm the **Founder & Lead Full Stack Engineer at [Qodeax](https://qodeax.com)**.
-
-I build software products and help startups and growing businesses transform ideas into scalable digital solutions — from SaaS platforms and AI-powered applications to MVPs and custom web & mobile software.
-
-My engineering philosophy is simple: **Build it right, design it to scale, and make it maintainable.**
-
-Beyond writing code, I enjoy system architecture, solving complex engineering problems, product thinking, and understanding how technology can solve real business challenges.
-
-- 🌍 **Location:** Bangladesh
-- 🏢 **Company:** [Qodeax](https://qodeax.com)
-- 💼 **Role:** Founder & Lead Full Stack Engineer
-- 🌐 **Portfolio:** [barkatulla.com](https://barkatulla.com)
-- ✉️ **Email:** [barkatullah.zx@gmail.com](mailto:barkatullah.zx@gmail.com)
-- 🧠 **Currently Exploring:** AI Engineering, RAG, and Intelligent Systems
-- 🚀 **Interests:** SaaS, MVPs, AI Products, System Design & Entrepreneurship
-
----
-
-## 🚀 Products & Ventures
-
-I believe in building products that solve actual problems.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏢 Qodeax
-
-Software engineering company building its own software products and delivering custom technology solutions for startups and growing businesses.
-
-**Focus:** SaaS · AI · MVP · Custom Software
-
-<a href="https://qodeax.com">Visit Qodeax →</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🏥 QDMS
-
-Diagnostic Management System designed to simplify diagnostic center operations, patient management, appointments, reporting, and business workflows.
-
-**Focus:** HealthTech · SaaS · Business Automation
-
-<a href="https://qdms.qodeax.com">Explore QDMS →</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💊 MediCarePLC
-
-A B2B pharmacy technology venture focused on empowering pharmacy owners with digital business management solutions.
-
-**Focus:** Pharmacy Tech · B2B · Mobile Applications
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 AI & Emerging Technology
-
-Exploring practical AI applications, Retrieval-Augmented Generation, intelligent workflows, and AI-powered product experiences.
-
-**Focus:** AI Engineering · RAG · LLM Applications
-
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
+### Products & Ventures
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,go,cpp,c,php" />
+  <a href="https://qodeax.com"><img src="https://img.shields.io/badge/Qodeax-Software%20Engineering-18181B?style=for-the-badge" /></a>
+  <a href="https://qdms.qodeax.com"><img src="https://img.shields.io/badge/QDMS-Diagnostic%20Management-0D9488?style=for-the-badge" /></a>
+  <a href="https://medicareplc.com"><img src="https://img.shields.io/badge/MediCarePLC-Pharmacy%20Technology-2563EB?style=for-the-badge" /></a>
 </p>
 
-### Frontend & Mobile
+### Skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,flutter" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,c,cpp,js,react,nextjs,ts,redux,nodejs,express,nestjs,go,fastapi,firebase,mongodb,postgres,mysql,supabase,postman,docker,prisma,flutter,linux,wordpress,php,kubernetes,nginx" />
+  </a>
 </p>
 
-### Backend & API Engineering
+### Core Engineering Knowledge
+
+- Data Structures & Algorithms (DSA)
+- Object-Oriented Programming (OOP)
+- Software Architecture & System Design
+- Clean Architecture & Design Patterns
+- RESTful API Development
+- Database Design & Optimization
+- Scalable SaaS Application Development
+- Full Stack & Cross-Platform Development
+
+### Socials
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi" />
+<a href="https://www.facebook.com/barkatzx" target="_blank" rel="noreferrer">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" />
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" />
+</picture>
+</a>
+<a href="https://www.github.com/barkatzx" target="_blank" rel="noreferrer">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" />
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" />
+</picture>
+</a>
+<a href="https://barkatzy.hashnode.dev" target="_blank" rel="noreferrer">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/hashnode-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/hashnode.svg" />
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/hashnode.svg" width="32" height="32" />
+</picture>
+</a>
+<a href="https://www.linkedin.com/in/barkatzx" target="_blank" rel="noreferrer">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" />
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" />
+</picture>
+</a>
+<a href="http://www.medium.com/@barkatullah.zx" target="_blank" rel="noreferrer">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" />
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" width="32" height="32" />
+</picture>
+</a>
+<a href="https://www.stackoverflow.com/users/barkatzx" target="_blank" rel="noreferrer">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" />
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" />
+</picture>
+</a>
 </p>
 
-### Databases & Data Management
+### GitHub Stats:
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase,redis" />
-</p>
+![GitHub Stats Card](https://ghstats.dev/api/card?username=barkatzx)
 
-### DevOps & Tools
+![Most Used Languages](https://ghstats.dev/api/langs?username=barkatzx&theme=tokyonight&layout=compact&max_langs=6&border_radius=12)
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,git,github,postman,prisma,vercel" />
-</p>
+![GitHub Activity](https://ghstats.dev/api/sparkline?username=barkatzx&days=30&width=800&height=150&line_color=7aa2f7&fill_color=7aa2f720&border_radius=12)
 
----
+### GitHub Trophies
 
-## 🧩 Engineering & Technical Interests
+![](https://github-profile-trophy.vercel.app/?username=barkatzx&theme=default&no-frame=false&no-bg=true&margin-w=4)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Top Contributed Repo
 
-**Software Engineering**
+![](https://github-contributor-stats.vercel.app/api?username=barkatzx&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Clean Architecture
-- Design Patterns
-- System Design
-- API Architecture
+### Support Me
 
-</td>
-<td width="50%" valign="top">
-
-**Product Engineering**
-
-- SaaS Architecture
-- Multi-Tenant Systems
-- Database Modeling
-- Distributed Systems
-- Performance Optimization
-- Scalable Applications
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=barkatzx&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=barkatzx&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-  <br/><br/>
-
-  <img width="75%" src="https://streak-stats.demolab.com?user=barkatzx&theme=tokyonight&hide_border=true" />
-
-  <br/><br/>
-
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=barkatzx&theme=tokyo-night&hide_border=true&area=true" />
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-  <img src="https://github-profile-trophy.vercel.app/?username=barkatzx&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" />
-
-</div>
-
----
-
-## 🌐 Let's Connect
-
-<div align="center">
-
-  <a href="https://www.linkedin.com/in/barkatzx">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/barkatzx">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.facebook.com/barkatzx">
-    <img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" />
-  </a>
-  <a href="https://barkatzy.hashnode.dev">
-    <img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" />
-  </a>
-  <a href="https://medium.com/@barkatullah.zx">
-    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
-  </a>
-  <a href="https://stackoverflow.com/users/barkatzx">
-    <img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" />
-  </a>
-
-  <br/><br/>
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:334155&height=100&section=footer" width="100%" />
-
-  <h3>Building Today. Shaping Tomorrow. 🚀</h3>
-
-  <i>Build with purpose. Engineer with discipline. Innovate with curiosity.</i>
-
-</div>
+<ul style="list-style-type: none; margin: 0;">
+<li style="display: inline-block; margin-right: 0.25rem;">
+<a href="https://www.buymeacoffee.com/barkatzx">
+<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/>
+</a>
+</li>
+</ul>
