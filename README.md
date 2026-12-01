@@ -8,10 +8,10 @@ I work with backend technologies such as Node.js, Express, FastAPI, and Golang, 
 On the application side, I build performant solutions using Flutter, React, and Next.js, focusing on clean architecture, maintainability, and end-to-end performance. Overall, my knowledge centers on designing and implementing scalable, well-structured, and efficient software systems. 🚀
 
 * 🌍  I'm based in Bangladesh
-* 🖥️  See my portfolio at [Portfolio](http://barkatullah.vercel.app/)
+* 🖥️  See my portfolio at [Portfolio](http://barkatulla.com/)
 * ✉️  You can contact me at [barkatullah.zx@gmail.com](mailto:barkatullah.zx@gmail.com)
-* 🚀  I'm currently working on [MediCarePLC](http://medicareplc.com)
-* 🧠  I'm learning C++
+* 🚀  I'm currently working on [Qodeax](http://qodeax.com)
+* 🧠  I'm learning RAG
 * 🤝  I'm open to collaborating on Interesting Project
 * ⚡  I'm a quick learner and code lover
 
