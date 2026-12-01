@@ -1,3 +1,8 @@
+<!-- =========================================================
+     BARKAT ULLAH | GITHUB PROFILE
+     Founder • Full Stack Engineer • Product Builder
+========================================================= -->
+
 <div align="center">
 
   <h1>Barkat Ullah</h1>
@@ -41,32 +46,13 @@ Beyond client work, I'm passionate about building products, exploring emerging t
 
 ## Current Focus
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🏗️ Product Engineering
-
-- SaaS & MVP Development
-- Software Architecture
-- Backend Engineering
-- Full Stack Applications
-- Cross-Platform Development
-
-    </td>
-    <td width="50%" valign="top">
-
-### 🤖 AI & Emerging Technology
-
-- AI-Powered Applications
-- Retrieval-Augmented Generation
-- LLM Integration
-- AI-Assisted Development
-- Intelligent Automation
-
-    </td>
-  </tr>
-</table>
+| 🏗️ Product Engineering | 🤖 AI & Emerging Technology |
+|:---|:---|
+| SaaS & MVP Development | AI-Powered Applications |
+| Software Architecture | Retrieval-Augmented Generation |
+| Backend Engineering | LLM Integration |
+| Full Stack Applications | AI-Assisted Development |
+| Cross-Platform Development | Intelligent Automation |
 
 ---
 
@@ -74,70 +60,20 @@ Beyond client work, I'm passionate about building products, exploring emerging t
 
 I believe in building products that solve real-world problems, not just writing code.
 
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center">
-
-<img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/01-primary-green-tile.jpg" width="80" height="80" alt="Qodeax Logo" />
-
-### 🏢 Qodeax
-
-**Software Engineering Company**
-
-Building our own software products and delivering custom technology solutions for startups and growing businesses.
-
-`SaaS` `AI` `MVP` `Custom Software`
-
-[Visit Qodeax →](https://qodeax.com)
-
-    </td>
-    <td width="50%" valign="top" align="center">
-
-<img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/app-icon-green-tile.jpg" width="80" height="80" alt="QDMS Logo" />
-
-### 🏥 QDMS
-
-**Diagnostic Management System**
-
-A software platform designed to streamline diagnostic center operations, patient management, appointments, referrals, and business workflows.
-
-`HealthTech` `SaaS` `Automation`
-
-[Explore QDMS →](https://qdms.qodeax.com)
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-
-<img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/MediCarePLC.png" width="80" height="80" alt="MediCarePLC Logo" />
-
-### 💊 MediCarePLC
-
-**Pharmacy Technology Venture**
-
-A B2B pharmacy technology venture focused on helping pharmacy owners manage and grow their businesses through digital solutions.
-
-`B2B` `Pharmacy Tech` `Mobile`
-
-[Visit MediCarePLC →](https://medicareplc.com)
-
-    </td>
-    <td width="50%" valign="top" align="center">
-
-<img src="https://img.shields.io/badge/AI-Innovation-7aa2f7?style=for-the-badge&logo=openai&logoColor=white" height="80" alt="AI Innovation" />
-
-### 🧠 AI & Innovation
-
-**Exploring What's Next**
-
-Experimenting with AI engineering, RAG architectures, LLM-powered workflows, and intelligent software products.
-
-`AI Engineering` `RAG` `LLMs`
-
-    </td>
-  </tr>
-</table>
+| | |
+|:---:|:---:|
+| <img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/01-primary-green-tile.jpg" width="80" height="80" alt="Qodeax Logo" /> | <img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/app-icon-green-tile.jpg" width="80" height="80" alt="QDMS Logo" /> |
+| **🏢 Qodeax** | **🏥 QDMS** |
+| **Software Engineering Company** | **Diagnostic Management System** |
+| Building our own software products and delivering custom technology solutions for startups and growing businesses. | A software platform designed to streamline diagnostic center operations, patient management, appointments, referrals, and business workflows. |
+| `SaaS` `AI` `MVP` `Custom Software` | `HealthTech` `SaaS` `Automation` |
+| [Visit Qodeax →](https://qodeax.com) | [Explore QDMS →](https://qdms.qodeax.com) |
+| <img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/MediCarePLC.png" width="80" height="80" alt="MediCarePLC Logo" /> | <img src="https://img.shields.io/badge/AI-Innovation-7aa2f7?style=for-the-badge&logo=openai&logoColor=white" height="80" alt="AI Innovation" /> |
+| **💊 MediCarePLC** | **🧠 AI & Innovation** |
+| **Pharmacy Technology Venture** | **Exploring What's Next** |
+| A B2B pharmacy technology venture focused on helping pharmacy owners manage and grow their businesses through digital solutions. | Experimenting with AI engineering, RAG architectures, LLM-powered workflows, and intelligent software products. |
+| `B2B` `Pharmacy Tech` `Mobile` | `AI Engineering` `RAG` `LLMs` |
+| [Visit MediCarePLC →](https://medicareplc.com) | |
 
 ---
 
