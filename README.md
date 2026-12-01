@@ -250,8 +250,4 @@ I'm always interested in meaningful conversations about software engineering, pr
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150" alt="Buy Me A Coffee" />
   </a>
 
-  <br/><br/>
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F2937,100:0D1117&height=100&section=footer" width="100%" alt="" />
-
 </div>
