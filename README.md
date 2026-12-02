@@ -1,196 +1,215 @@
 <!-- ============================================================
-     BARKAT ULLAH · GITHUB PROFILE  (v3 · spec-sheet / bento style)
+     BARKAT ULLAH · GITHUB PROFILE  (v4 · landing-page style)
 ============================================================ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:0B0F19,100:F59E0B&text=BARKAT%20ULLAH&fontSize=54&fontColor=FFFFFF&fontAlignY=45&desc=Founder%20%E2%80%A2%20Full%20Stack%20Engineer%20%E2%80%A2%20AI%20Engineer&descSize=16&descAlignY=68" width="100%" alt="Barkat Ullah" />
+<img src="https://capsule-render.vercel.app/api?type=soft&height=150&color=0:0EA5E9,100:8B5CF6&text=Hi%2C%20I'm%20Barkat%20%F0%9F%91%8B&fontSize=44&fontColor=FFFFFF&fontAlignY=55" width="100%" alt="Hi, I'm Barkat" />
 
-[![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&width=620&lines=%24+building+scalable+software+products;%24+engineering+intelligent+AI+systems;%24+shipping+ideas+that+matter)](https://github.com/barkatzx)
+### Founder & CTO at [Qodeax](https://qodeax.com)
 
-<a href="https://barkatulla.com"><img src="https://img.shields.io/badge/PORTFOLIO-barkatulla.com-F59E0B?style=flat-square&labelColor=0B0F19&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://qodeax.com"><img src="https://img.shields.io/badge/CTO-Qodeax-F59E0B?style=flat-square&labelColor=0B0F19&logo=googlechrome&logoColor=white" alt="Qodeax" /></a>
-<a href="https://www.linkedin.com/in/barkatzx"><img src="https://img.shields.io/badge/LINKEDIN-connect-F59E0B?style=flat-square&labelColor=0B0F19&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:barkatullah.zx@gmail.com"><img src="https://img.shields.io/badge/EMAIL-say%20hi-F59E0B?style=flat-square&labelColor=0B0F19&logo=gmail&logoColor=white" alt="Email" /></a>
+**I turn ideas into scalable software: SaaS platforms, solid backends, mobile apps and AI-powered products.**
+
+<br/>
+
+<a href="https://barkatulla.com"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20%20View%20Portfolio-0EA5E9?style=for-the-badge" alt="View Portfolio" /></a>
+<a href="mailto:barkatullah.zx@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F%20%20Get%20in%20Touch-8B5CF6?style=for-the-badge" alt="Get in Touch" /></a>
+<a href="https://qodeax.com"><img src="https://img.shields.io/badge/%F0%9F%8F%A2%20%20Work%20With%20Qodeax-111827?style=for-the-badge" alt="Work with Qodeax" /></a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/github/followers/barkatzx?style=flat-square&label=Followers&color=0EA5E9&labelColor=111827" alt="Followers" />
+<img src="https://img.shields.io/github/stars/barkatzx?style=flat-square&label=Stars&color=8B5CF6&labelColor=111827" alt="Stars" />
+<img src="https://img.shields.io/badge/Based%20in-Bangladesh%20%F0%9F%87%A7%F0%9F%87%A9-0EA5E9?style=flat-square&labelColor=111827" alt="Location" />
+<img src="https://img.shields.io/badge/Status-Open%20to%20collaborate-22C55E?style=flat-square&labelColor=111827" alt="Status" />
 
 </div>
 
 <br/>
 
-## 01 &nbsp;/&nbsp; Profile
+> [!NOTE]
+> **My philosophy:** Good software is not just about making things work. It's about building systems that can evolve.
 
-I'm the **Founder & CTO at [Qodeax](https://qodeax.com)**. I help startups and growing businesses turn ideas into scalable digital products, covering architecture, databases, backend, web and mobile apps, deployment and optimization.
+<br/>
 
-> *Good software is not just about making things work. It's about building systems that can evolve.*
+## ✨ What I Do
 
-```yaml
-name:      Barkat Ullah
-role:      Founder & CTO @ Qodeax
-location:  Bangladesh 🇧🇩
-building:  [SaaS platforms, MVPs, AI-powered apps]
-exploring: [RAG, LLM workflows, intelligent automation]
-values:    [clean architecture, performance, maintainability]
-open_to:   meaningful collaborations
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+### 🏗️
+**Product Engineering**
+
+SaaS & MVP development, multi-tenant systems, software architecture and full stack apps.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### ⚙️
+**Backend & Data**
+
+Maintainable APIs, business logic and well-modeled PostgreSQL databases that scale.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🤖
+**AI Engineering**
+
+RAG pipelines, LLM integration and intelligent automation inside real products.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🚀 Products & Ventures
+
+<table>
+<tr>
+<td align="center" width="25%" valign="top">
+<br/>
+<a href="https://qodeax.com"><img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/01-primary-green-tile.jpg" width="84" height="84" alt="Qodeax" /></a>
+<h3>Qodeax</h3>
+<sub><b>Software Engineering Agency</b></sub>
+<br/><br/>
+<sub>Custom software and in-house products for startups and growing businesses.</sub>
+<br/><br/>
+<code>SaaS</code> <code>AI</code> <code>MVP</code>
+<br/><br/>
+<a href="https://qodeax.com"><b>Visit →</b></a>
+<br/><br/>
+</td>
+<td align="center" width="25%" valign="top">
+<br/>
+<a href="https://qdms.qodeax.com"><img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/app-icon-green-tile.jpg" width="84" height="84" alt="QDMS" /></a>
+<h3>QDMS</h3>
+<sub><b>Diagnostic Management System</b></sub>
+<br/><br/>
+<sub>Patients, appointments, referrals and workflows for diagnostic centers.</sub>
+<br/><br/>
+<code>HealthTech</code> <code>SaaS</code>
+<br/><br/>
+<a href="https://qdms.qodeax.com"><b>Explore →</b></a>
+<br/><br/>
+</td>
+<td align="center" width="25%" valign="top">
+<br/>
+<a href="https://medicareplc.com"><img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/MediCarePLC.png" width="84" height="84" alt="MediCarePLC" /></a>
+<h3>MediCarePLC</h3>
+<sub><b>Pharmacy Technology</b></sub>
+<br/><br/>
+<sub>B2B platform helping pharmacy owners manage and grow digitally.</sub>
+<br/><br/>
+<code>B2B</code> <code>Mobile</code>
+<br/><br/>
+<a href="https://medicareplc.com"><b>Visit →</b></a>
+<br/><br/>
+</td>
+<td align="center" width="25%" valign="top">
+<br/>
+<img src="https://img.shields.io/badge/AI-LAB-8B5CF6?style=for-the-badge&logo=openai&logoColor=white" height="40" alt="AI Lab" />
+<br/><br/><br/>
+<h3>AI Lab</h3>
+<sub><b>Exploring What's Next</b></sub>
+<br/><br/>
+<sub>Experiments with RAG, LLM workflows and intelligent products.</sub>
+<br/><br/>
+<code>RAG</code> <code>LLMs</code>
+<br/><br/>
+<sub><i>In progress</i></sub>
+<br/><br/>
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🧩 How I Build
+
+```mermaid
+flowchart LR
+    A([💡 Idea]) --> B[🧭 Architecture<br/>& Data Model]
+    B --> C[⚙️ Backend<br/>& APIs]
+    C --> D[🖥️ Web & Mobile<br/>Apps]
+    D --> E[🚢 Deploy<br/>& Optimize]
+    E --> F([📈 Evolve])
+    F -.-> B
 ```
 
 <br/>
 
-## 02 &nbsp;/&nbsp; Ventures
+## 🛠️ Tech Stack
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-<img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/01-primary-green-tile.jpg" width="56" align="left" alt="Qodeax" />
+| | |
+|:--|:--|
+| **Languages & Frameworks** | <img src="https://skillicons.dev/icons?i=py,c,cpp,js,ts,react,nextjs,redux,nodejs,express,nestjs,go,fastapi,flutter,php,wordpress&perline=8" alt="Languages and frameworks" /> |
+| **Databases & Backend** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase,redis,prisma&perline=7" alt="Databases and backend" /> |
+| **Infrastructure & Tools** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,git,github,postman,vercel&perline=8" alt="Infrastructure and tools" /> |
+| **AI & AI-Assisted Dev** | <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" /> <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" /> <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" /> <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" /> <img src="https://img.shields.io/badge/Copilot-181717?style=flat-square&logo=githubcopilot&logoColor=white" alt="Copilot" /> <img src="https://img.shields.io/badge/OpenCode-18181B?style=flat-square&logo=terminal&logoColor=white" alt="OpenCode" /> |
 
-&nbsp;**Qodeax** · *Software Engineering Agency*<br/>
-&nbsp;<sub>`SaaS` `AI` `MVP` `Custom Software`</sub>
-
-<br/>
-
-Builds in-house products and delivers custom technology for startups and growing businesses.
-
-**[Visit Qodeax →](https://qodeax.com)**
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/app-icon-green-tile.jpg" width="56" align="left" alt="QDMS" />
-
-&nbsp;**QDMS** · *Diagnostic Management System*<br/>
-&nbsp;<sub>`HealthTech` `SaaS` `Automation`</sub>
+</div>
 
 <br/>
 
-Streamlines diagnostic center operations: patients, appointments, referrals and business workflows.
+## 📐 Engineering Principles
 
-**[Explore QDMS →](https://qdms.qodeax.com)**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/MediCarePLC.png" width="56" align="left" alt="MediCarePLC" />
-
-&nbsp;**MediCarePLC** · *Pharmacy Technology*<br/>
-&nbsp;<sub>`B2B` `Pharmacy Tech` `Mobile`</sub>
+- **Fundamentals:** data structures, algorithms and object-oriented design
+- **Architecture:** system design, clean architecture and design patterns
+- **Backend:** API design, business logic and scalable services
+- **Databases:** data modeling, query optimization and PostgreSQL
+- **Applications:** React, Next.js and Flutter
+- **Quality:** maintainability, performance and reliability
 
 <br/>
 
-Helps pharmacy owners manage and grow their businesses through digital solutions.
-
-**[Visit MediCarePLC →](https://medicareplc.com)**
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/AI-LAB-F59E0B?style=for-the-badge&labelColor=0B0F19&logo=openai&logoColor=white" height="44" align="left" alt="AI Lab" />
-
-&nbsp;**AI & Innovation** · *Exploring what's next*<br/>
-&nbsp;<sub>`AI Engineering` `RAG` `LLMs`</sub>
-
-<br/>
-
-Experiments with RAG architectures, LLM-powered workflows and intelligent software products.
-
-*In progress*
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 03 &nbsp;/&nbsp; Tech Stack
-
-**Languages & Frameworks**
-
-<img src="https://skillicons.dev/icons?i=py,c,cpp,js,ts,react,nextjs,redux,nodejs,express,nestjs,go,fastapi,flutter,php,wordpress&perline=16" alt="Languages and frameworks" />
-
-**Databases & Backend Services**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase,redis,prisma&perline=7" alt="Databases and backend" />
-
-**Infrastructure & Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,git,github,postman,vercel&perline=8" alt="Infrastructure and tools" />
-
-**AI & AI-Assisted Development**
-
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
-<img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
-<img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
-<img src="https://img.shields.io/badge/Copilot-181717?style=flat-square&logo=githubcopilot&logoColor=white" alt="Copilot" />
-<img src="https://img.shields.io/badge/OpenCode-18181B?style=flat-square&logo=terminal&logoColor=white" alt="OpenCode" />
-
-<br/>
-
-## 04 &nbsp;/&nbsp; Engineering Principles
-
-<table>
-<tr>
-<td width="25%" valign="top"><b>🧠 Fundamentals</b><br/><sub>Data structures, algorithms, OOP</sub></td>
-<td width="25%" valign="top"><b>🏛️ Architecture</b><br/><sub>System design, clean architecture, design patterns</sub></td>
-<td width="25%" valign="top"><b>⚙️ Backend</b><br/><sub>API design, business logic, scalable services</sub></td>
-<td width="25%" valign="top"><b>🗄️ Databases</b><br/><sub>Data modeling, query optimization, PostgreSQL</sub></td>
-</tr>
-<tr>
-<td valign="top"><b>📦 Product</b><br/><sub>SaaS, MVPs, multi-tenant systems</sub></td>
-<td valign="top"><b>📱 Applications</b><br/><sub>React, Next.js, Flutter</sub></td>
-<td valign="top"><b>🤖 AI</b><br/><sub>RAG, LLM integration, AI workflows</sub></td>
-<td valign="top"><b>✅ Quality</b><br/><sub>Maintainability, performance, reliability</sub></td>
-</tr>
-</table>
-
-<br/>
-
-## 05 &nbsp;/&nbsp; GitHub Activity
+## 📊 GitHub Stats
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=barkatzx&show_icons=true&theme=transparent&hide_border=true&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=barkatzx&show_icons=true&theme=default&hide_border=true&title_color=D97706&icon_color=D97706&rank_icon=github" alt="GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=barkatzx&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=barkatzx&show_icons=true&theme=default&hide_border=true&title_color=0EA5E9&icon_color=8B5CF6&rank_icon=github" alt="GitHub stats" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=barkatzx&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=F59E0B&text_color=C9D1D9" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=barkatzx&layout=compact&langs_count=8&theme=default&hide_border=true&title_color=D97706" alt="Top languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=barkatzx&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=barkatzx&layout=compact&langs_count=8&theme=default&hide_border=true&title_color=0EA5E9" alt="Top languages" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=barkatzx&theme=transparent&hide_border=true&ring=F59E0B&fire=F59E0B&currStreakLabel=F59E0B&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" />
-  <img width="100%" src="https://streak-stats.demolab.com?user=barkatzx&theme=default&hide_border=true&ring=D97706&fire=D97706&currStreakLabel=D97706" alt="GitHub streak" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=barkatzx&theme=react-dark&hide_border=true&area=true&bg_color=0D1117&color=38BDF8&line=8B5CF6&point_color=FFFFFF" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=barkatzx&theme=minimal&hide_border=true&area=true&color=0EA5E9&line=8B5CF6" alt="Contribution activity" />
 </picture>
 
 </div>
 
 <br/>
 
-## 06 &nbsp;/&nbsp; Contact
+## 🤝 Let's Connect
 
-I'm always up for conversations about software engineering, product development, entrepreneurship and emerging technology.
-
-| | |
-|:--|:--|
-| 🌐 **Portfolio** | [barkatulla.com](https://barkatulla.com) |
-| ✉️ **Email** | [barkatullah.zx@gmail.com](mailto:barkatullah.zx@gmail.com) |
-| 🏢 **Company** | [qodeax.com](https://qodeax.com) |
-| 💼 **LinkedIn** | [in/barkatzx](https://www.linkedin.com/in/barkatzx) |
-| ✍️ **Writing** | [Medium](https://medium.com/@barkatullah.zx) · [Hashnode](https://barkatzy.hashnode.dev) |
-| 👥 **Social** | [GitHub](https://github.com/barkatzx) · [Facebook](https://www.facebook.com/barkatzx) |
+I'm always open to conversations about software engineering, product development, entrepreneurship and emerging tech.
 
 <div align="center">
 
-<br/>
+<a href="https://www.linkedin.com/in/barkatzx"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/barkatzx"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://medium.com/@barkatullah.zx"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+<a href="https://barkatzy.hashnode.dev"><img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode" /></a>
+<a href="https://www.facebook.com/barkatzx"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="mailto:barkatullah.zx@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/><br/>
 
 <sub><i>Build with purpose. Engineer with discipline. Innovate with curiosity.</i></sub>
 
 <br/><br/>
 
-<a href="https://www.buymeacoffee.com/barkatzx"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-F59E0B?style=flat-square&labelColor=0B0F19&logo=buymeacoffee&logoColor=white" alt="Buy Me A Coffee" /></a>
+<a href="https://www.buymeacoffee.com/barkatzx"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black" alt="Buy Me A Coffee" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0B0F19,100:F59E0B&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0EA5E9,100:8B5CF6&section=footer" width="100%" alt="" />
 
 </div>
