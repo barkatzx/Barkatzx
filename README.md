@@ -15,12 +15,12 @@ I build scalable software products and help startups and growing businesses turn
 
 ## Products & ventures
 
-| Project | Description | Link |
-|:--|:--|:--|
-| **Qodeax** | Software engineering agency building in-house products and custom solutions for startups and growing businesses | [qodeax.com](https://qodeax.com) |
-| **QDMS** | Diagnostic management system for patients, appointments, referrals and workflows in diagnostic centers | [qdms.qodeax.com](https://qdms.qodeax.com) |
-| **MediCarePLC** | B2B pharmacy technology venture helping pharmacy owners manage and grow their business digitally | [medicareplc.com](https://medicareplc.com) |
-| **AI Lab** | Experiments with RAG architectures, LLM-powered workflows and intelligent software products | In progress |
+| | Project | Description | Link |
+|:-:|:--|:--|:--|
+| <img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/01-primary-green-tile.jpg" width="56" height="56" alt="Qodeax" /> | **Qodeax** | Software engineering agency building in-house products and custom solutions for startups and growing businesses | [qodeax.com](https://qodeax.com) |
+| <img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/app-icon-green-tile.jpg" width="56" height="56" alt="QDMS" /> | **QDMS** | Diagnostic management system for patients, appointments, referrals and workflows in diagnostic centers | [qdms.qodeax.com](https://qdms.qodeax.com) |
+| <img src="https://zhzrepkqcvqmwfdmqnnf.supabase.co/storage/v1/object/public/QDMS/logo/MediCarePLC.png" width="56" height="56" alt="MediCarePLC" /> | **MediCarePLC** | B2B pharmacy technology venture helping pharmacy owners manage and grow their business digitally | [medicareplc.com](https://medicareplc.com) |
+| <img src="https://img.shields.io/badge/AI-Lab-412991?style=for-the-badge&logo=openai&logoColor=white" height="28" alt="AI Lab" /> | **AI Lab** | Experiments with RAG architectures, LLM-powered workflows and intelligent software products | In progress |
 
 ## Tech stack
 
@@ -33,7 +33,13 @@ I build scalable software products and help startups and growing businesses turn
 **Infrastructure & tools**<br/>
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,git,github,postman,vercel&perline=8" alt="Infrastructure and tools" />
 
-**AI & AI-assisted development:** OpenAI, Claude, Gemini, Cursor, GitHub Copilot, OpenCode
+**AI & AI-assisted development**<br/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+<img src="https://img.shields.io/badge/GitHub%20Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+<img src="https://img.shields.io/badge/OpenCode-18181B?style=for-the-badge&logo=terminal&logoColor=white" alt="OpenCode" />
 
 ## Engineering principles
 
