@@ -1,7 +1,6 @@
 # Hi, I'm Barkat Ullah 👋
 
-**Founder & CTO at [Qodeax](https://qodeax.com)** · Full Stack Engineer · AI Engineer · Bangladesh 🇧🇩
-
+**Founder & CTO at [Qodeax](https://qodeax.com)**
 I build scalable software products and help startups and growing businesses turn ideas into reliable digital solutions. I work across the full product lifecycle: architecture, databases, backend systems, web and mobile apps, deployment and optimization.
 
 > Good software is not just about making things work. It's about building systems that can evolve.
